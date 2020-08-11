@@ -21,7 +21,10 @@
 | `id`  | integer  |  primary key | 
 | `username`  |  string | not null, unique, indexed  |   
 | `session_token`  | string  | not null, indexed, unique  |   
-| `password_digest`  |  string | not null  |  
+| `password_digest`  |  string | not null  |
+| `created_at`  |  datetime | not null  |
+| `updated_at`  |  datetime | not null  |
+
 
 ## `photos`
 | `column name`  | `data type`  | `details`  |
@@ -31,35 +34,36 @@
 | `user_id`  | integer  | foreign key, not null  |   
 | `description`  |  string | not null  |
 | `img_url`  |  string | not null  | 
+| `created_at`  |  datetime | not null  |
+| `updated_at`  |  datetime | not null  |
 
 ## `follows`
 | `column name`  | `data type`  | `details`  |
 |---|---|---|
 | `id`  | integer  |  primary key | 
-| `user_id`  | integer  | foreign key, not null  |   
+| `user_id`  | integer  | foreign key, not null  |
+| `created_at`  |  datetime | not null  |
+| `updated_at`  |  datetime | not null  |   
 
 
 
 
 **Sample State**
 {
-  "pokemon": {
+  "users": {
     "id": 5,
-    "name": "Rhydon",
-    "attack": 130,
-    "defense": 120,
-    "moves": [
-      "horn attack",
-      // ...
-    ],
-    "poke_type": "ground",
+    "username": "fordPrefect42",
+    "password_digest": $2a$12$lpzQ2IPyYrr1ZkOoFcKhe.YoMuoO3hV8Cu08NokHK6t7Rba861lS,
+    "session_token": 0_p_AXtlOmPQjKWJry94Eg,
+    
+
     "image_url": "/assets/pokemon_snaps/112-054fbbe24b26953dc0a44be531802d9a5351e19386c5aad125e36e1d3006fd66.svg",
     "item_ids": [
       642,
       // ...
     ]
   },
-  "items": {
+  "photos": {
     "640": {
       "id": 640,
       "name": "Small Concrete Wallet",
