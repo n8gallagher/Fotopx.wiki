@@ -51,7 +51,8 @@
             "password_digest": "a2$UUZQNbnsHAe4ohF1YfiyOuDn2fmpV7wVttLtQ/woW6pzDPaMB/D2K",
             "session_token": "vjuc-eUZ48HrXDDIQy7oKg",
             `}`
-    } "photos": {
+    },
+    "photos": {
         1889: {"id": 1889,
             "title": "rain on green hilltops",
             "description": "heavy downpour over the rocky mountains in spring",
