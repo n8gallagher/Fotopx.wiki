@@ -1,3 +1,5 @@
+This is a clone of 500px. This app is for posting pictures and finding great photographers or clients.
+
 **MVP List (estimated time to complete)**
 
 1. User Auth (< 1 week)
