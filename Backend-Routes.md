@@ -4,11 +4,11 @@
 
 `GET /` `StaticPagesController#root`
 
-# API endpoints
+## API endpoints
 
-# `users`
+## `users`
 
-# `session`
+## `session`
 
-# `follows`
+## `follows`
 
