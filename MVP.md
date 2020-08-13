@@ -2,7 +2,7 @@ This is a clone of 500px. This app is for posting pictures and finding great pho
 
 **MVP List (estimated time to complete)**
 
-1. User Auth (< 1 week)
+1. User Auth (< 1 week) **CRUD {Read, Create, Destroy}**
     * Should allow a new user to be created in a form on a sign up page.
     * Should allow users to log in using their password.
     * Should redirect users who are not logged in to the sign up page when they try to reach a protected route.
@@ -16,12 +16,12 @@ This is a clone of 500px. This app is for posting pictures and finding great pho
 3. Production README (2 weeks)
     * Should be a README about the site.
     * Should highlight important features for recruiters.
-4. Post Pictures (1 week) **CRUD**
+4. Post Pictures (1 week) **CRUD {Read, Create, Update, Destroy}**
     * Allow a logged-in user to post a new photo. 
     * New photo information should persist to the database.
     * Allow a user to delete their own photos.
     * Page should be adequately styled.
-5. Follows (1 week)
+5. Follows (1 week) **CRUD {Create, Destroy}**
     * Allow a logged-in user to follow a photographer. 
     * should be added to the users following, should add self to the followed photographer's followers. 
     * The followed photographer should display on the logged-in user's following page.
