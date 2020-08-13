@@ -8,8 +8,8 @@
 
 `users`
     * `GET /api/users` - returns all users
-    * `POST /api/users` - sign up
-    * `POST /api/users/:id` - profile page for user with id :id
+*     `POST /api/users` - sign up
+*     `POST /api/users/:id` - profile page for user with id :id
 
 **`session`**
     * `POST /api/session` - log in
