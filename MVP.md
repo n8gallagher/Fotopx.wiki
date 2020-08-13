@@ -1,31 +1,31 @@
-**MVP List**
+**MVP List (estimated time to complete)**
 
-1. User Auth
+1. User Auth (< 1 week)
     * Should allow a new user to be created in a form on a sign up page.
     * Should allow users to log in using their password.
     * Should redirect users who are not logged in to the sign up page when they try to reach a protected route.
     * Should optionally display login/signup buttons or logout button depending on if the user is logged in.
     * Should log a user out.
     * should include a demo user option
-2. Heroku
+2. Heroku (1.5 weeks)
     * The site should be hosted on Heroku
     * It should be accessible publicly
     * the site should look the same across different browsers.
-3. Production README
+3. Production README (2 weeks)
     * Should be a README about the site.
     * Should highlight important features for recruiters.
-4. Post Pictures
+4. Post Pictures (1 week)
     * Allow a logged-in user to post a new photo. 
     * New photo information should persist to the database. 
     * Page should be adequately styled.
-5. Follows
+5. Follows (1 week)
     * Allow a logged-in user to follow a photographer. 
     * should be added to the users following, should add self to the followed photographer's followers. 
     * The followed photographer should display on the logged-in user's following page.
-6. Home Feed
+6. Home Feed (1.5-2 weeks)
     * Display's a logged-in user's home feed of photos. 
     * the page should be adequately styled.
-7. Profile Page
+7. Profile Page (1.5 weeks)
     * A logged in user can see their own profile or the profiles of other photographers. 
     * Allows a user to upload a profile picture of themselves. 
     * Displays correct information about the photographer or user. 
