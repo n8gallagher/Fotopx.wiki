@@ -14,9 +14,10 @@
 3. Production README (2 weeks)
     * Should be a README about the site.
     * Should highlight important features for recruiters.
-4. Post Pictures (1 week)
+4. Post Pictures (1 week) CRUD
     * Allow a logged-in user to post a new photo. 
-    * New photo information should persist to the database. 
+    * New photo information should persist to the database.
+    * Allow a user to delete their own photos.
     * Page should be adequately styled.
 5. Follows (1 week)
     * Allow a logged-in user to follow a photographer. 
