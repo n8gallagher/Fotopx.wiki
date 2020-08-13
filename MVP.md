@@ -8,36 +8,36 @@
     * Should log a user out.
     * should include a demo user option
 2. Heroku
-  * The site should be hosted on Heroku
-  * It should be accessible publicly
-  * the site should look the same across different browsers.
+    * The site should be hosted on Heroku
+    * It should be accessible publicly
+    * the site should look the same across different browsers.
 3. Production README
-  * Should be a README about the site.
-  * Should highlight important features for recruiters.
+    * Should be a README about the site.
+    * Should highlight important features for recruiters.
 4. Post Pictures
-  * Allow a logged-in user to post a new photo. 
-  * New photo information should persist to the database. 
-  * Page should be adequately styled.
+    * Allow a logged-in user to post a new photo. 
+    * New photo information should persist to the database. 
+    * Page should be adequately styled.
 5. Follows
-  * Allow a logged-in user to follow a photographer. 
-  * should be added to the users following, should add self to the followed photographer's followers. 
-  * The followed photographer should display on the logged-in user's following page.
+    * Allow a logged-in user to follow a photographer. 
+    * should be added to the users following, should add self to the followed photographer's followers. 
+    * The followed photographer should display on the logged-in user's following page.
 6. Home Feed
-  * Display's a logged-in user's home feed of photos. 
-  * the page should be adequately styled.
+    * Display's a logged-in user's home feed of photos. 
+    * the page should be adequately styled.
 7. Profile Page
-  * A logged in user can see their own profile or the profiles of other photographers. 
-  * Allows a user to upload a profile picture of themselves. 
-  * Displays correct information about the photographer or user. 
+    * A logged in user can see their own profile or the profiles of other photographers. 
+    * Allows a user to upload a profile picture of themselves. 
+    * Displays correct information about the photographer or user. 
 8. Bonus: Tags
-  * A logged-in user can add tags to their own photos. 
-  * Allows for adding and removing many tags. 
-  * The page is adequately styled.
+    * A logged-in user can add tags to their own photos. 
+    * Allows for adding and removing many tags. 
+    * The page is adequately styled.
 9. Bonus: Discover
-  * A user can visit a discover page to find new content and creators. 
-  * The page should be sorted by categories, styles and topics. 
-  * The page should be adequately styled.
+    * A user can visit a discover page to find new content and creators. 
+    * The page should be sorted by categories, styles and topics. 
+    * The page should be adequately styled.
 10. Bonus: Notifications
-  * A user should be notified of new follows. 
-  * A notification should be displayed in the header. 
-  * The feature should be adequately styled.
+    * A user should be notified of new follows. 
+    * A notification should be displayed in the header. 
+    * The feature should be adequately styled.
