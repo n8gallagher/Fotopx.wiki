@@ -17,7 +17,6 @@
 | `title`  |  string | not null, unique, indexed  |   
 | `user_id`  | integer  | foreign key, not null  |   
 | `description`  |  string | not null  |
-| `img_url`  |  string | not null  | 
 | `created_at`  |  datetime | not null  |
 | `updated_at`  |  datetime | not null  |
 
