@@ -4,12 +4,12 @@ This is a clone of 500px. This app is for posting pictures and finding great pho
 
 **1. User Auth (4 days) CRUD {Read, Create, Destroy}**
 
-    * Should allow a new user to be created in a form on a sign up page.
-    * Should allow users to log in using their password.
-    * Should redirect users who are not logged in to the sign up page when they try to reach a protected route.
-    * Should optionally display login/signup buttons or logout button depending on if the user is logged in.
-    * Should log a user out.
-    * should include a demo user option
+  * Should allow a new user to be created in a form on a sign up page.
+  * Should allow users to log in using their password.
+  * Should redirect users who are not logged in to the sign up page when they try to reach a protected route.
+  * Should optionally display login/signup buttons or logout button depending on if the user is logged in.
+  * Should log a user out.
+  * should include a demo user option
 2. Heroku (1.5 weeks)
     * The site should be hosted on Heroku
     * It should be accessible publicly
