@@ -2,7 +2,7 @@ This is a clone of 500px. This app is for posting pictures and finding great pho
 
 # MVP List (estimated time to complete)
 
-**1. User Auth (4 days) CRUD {Read, Create, Destroy}**
+### 1. User Auth (4 days) CRUD {Read, Create, Destroy}
 
   * Should allow a new user to be created in a form on a sign up page.
   * Should allow users to log in using their password.
