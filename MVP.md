@@ -1,8 +1,8 @@
 This is a clone of 500px. This app is for posting pictures and finding great photographers or clients.
 
-**MVP List (estimated time to complete)**
+# MVP List (estimated time to complete)
 
-1. User Auth (< 1 week) **CRUD {Read, Create, Destroy}**
+### 1. User Auth (4 days) CRUD {Read, Create, Destroy}
     * Should allow a new user to be created in a form on a sign up page.
     * Should allow users to log in using their password.
     * Should redirect users who are not logged in to the sign up page when they try to reach a protected route.
