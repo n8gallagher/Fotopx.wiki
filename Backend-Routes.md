@@ -7,7 +7,6 @@
 ### API endpoints
 
 ### `users`
-*   `GET /api/users` - returns all users
 *   `POST /api/users` - sign up
 *   `GET /api/users/:id` - profile page for user with id :id
 
@@ -20,7 +19,7 @@
 *   `GET /api/photos/:id` - returns the photo with the id :id
 *   `POST /api/photos` - creates a photo
 *   `PATCH /api/photos/:id` - edits a photo
-*   `DELETE /api/photo/:id` - remove a photo
+*   `DELETE /api/photos/:id` - remove a photo
 
 ### `follows`
 *   `POST /api/users/:id/follows` - follow a user
