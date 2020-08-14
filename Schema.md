@@ -26,7 +26,7 @@
 * `user_id` references `users`
 * index on `user_id`
 
-## `follows`
+## `likes`
 | **column name** | **data type**  | **details**  |
 |---|---|---|
 | `id`  | integer  |  primary key | 
@@ -38,3 +38,15 @@
 * `user_id` references `users`
 * `photo_id` references `photos`
 * index on `[:photo_id, :user_id], unique: true`
+
+## `follows`
+| **column name** | **data type**  | **details**  |
+|---|---|---|
+| `id`  | integer  |  primary key | 
+| `follower_id`  | integer  | foreign key, not null, indexed  |
+| `followee_id`  | integer  | foreign key, not null, indexed  |
+| `created_at`  |  datetime | not null  |
+| `updated_at`  |  datetime | not null  |   
+* `follower_id` references `users`
+* `followee_id` references `users`
+* index on `[:follower_id, :followee_id], unique: true`
