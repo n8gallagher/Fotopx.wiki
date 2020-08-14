@@ -6,4 +6,5 @@ Wiki Pages
   * [MVP](https://github.com/n8gallagher/nate_fsp/wiki/MVP)
   * [Sample State](https://github.com/n8gallagher/nate_fsp/wiki/Sample-State)
   * [Schema](https://github.com/n8gallagher/nate_fsp/wiki/Schema)
+  * [Schema](https://github.com/n8gallagher/nate_fsp/wiki/Frontend-Routes)
 
