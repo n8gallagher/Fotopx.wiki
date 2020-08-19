@@ -1,6 +1,6 @@
 Welcome to the nate_fsp wiki!
 
-This site is a clone of 500px, check out the live site here: [Live Website](https://fotopx.heroku.com/)
+This site is a clone of 500px, check out the live site here: [Live Website](https://fotopx.herokuapp.com/)
 
 Wiki Pages
   * [MVP](https://github.com/n8gallagher/nate_fsp/wiki/MVP)
